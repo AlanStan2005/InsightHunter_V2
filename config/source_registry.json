@@ -1,0 +1,8 @@
+[
+  {"domains":["arxiv.org","proceedings.mlr.press","ieeexplore.ieee.org","openreview.net"],"publisher_type":"academic","bucket":"academic","reason":"论文或会议记录；检查具体工作与版本"},
+  {"domains":["deepmind.google","research.nvidia.com","physicalintelligence.company","pi.website"],"publisher_type":"enterprise","bucket":"company","reason":"机器人领域的技术发布线索；公告与实际效果分别判断"},
+  {"domains":["spectrum.ieee.org","therobotreport.com","jiqizhixin.com"],"publisher_type":"media","bucket":"media","reason":"科技报道可定位采访与报道所依赖的原始材料"},
+  {"domains":["ifr.org","mckinsey.com","pitchbook.com"],"publisher_type":"research_investment","bucket":"industry","reason":"协会统计与产业研究；核对口径及出处"},
+  {"domains":["bmwgroup.com","group.mercedes-benz.com","ccgp.gov.cn"],"publisher_type":"unknown","bucket":"deployment","reason":"客户或采购方可能公开部署、验收及采购情况"},
+  {"domains":["github.com","discourse.ros.org","huggingface.co"],"publisher_type":"unknown","bucket":"community","reason":"开发者讨论与技术材料；作者、项目、原始性需按页核实"}
+]

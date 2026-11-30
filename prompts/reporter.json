@@ -1,0 +1,20 @@
+{
+  "statuses": {
+    "final": "证据支持、待未来验证的非共识候选洞察",
+    "exploratory": "语料内非共识候选（探索档，待验证）",
+    "emerging": "有证据的新兴假设，非共识性尚未确立",
+    "watchlist": "待验证",
+    "disputed": "有决定性反证或争议",
+    "rejected": "淘汰",
+    "duplicate": "重复归档"
+  },
+  "validation_fields": {
+    "scope": "对象与范围",
+    "metric": "指标",
+    "direction_or_comparator": "方向或参照",
+    "time_window": "时间窗",
+    "data_method": "数据获取",
+    "failure_condition": "失败条件"
+  },
+  "interpretation": "样本比例仅描述本次定向检索。独立起源不明的材料保留为线索。评分采用运行前冻结的启发式权重，尚未经校准。"
+}
